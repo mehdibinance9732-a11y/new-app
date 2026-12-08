@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="service_description">متن روی صفحه را فقط روی همین گوشی می‌خواند تا از آن فایل Excel/CSV/JSON بسازد. اینترنت ندارد.</string>
+</resources>
